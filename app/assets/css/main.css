@@ -1,0 +1,50 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+@import "@fontsource-variable/bricolage-grotesque";
+@import "@fontsource-variable/instrument-sans";
+
+@theme static {
+  --font-sans: "Instrument Sans Variable", system-ui, sans-serif;
+  --font-display: "Bricolage Grotesque Variable", system-ui, sans-serif;
+}
+
+:root {
+  --ui-radius: 0.375rem;
+  --ui-primary: #000;
+  --ui-bg: #fff;
+  --page: #f5f5f5;
+  --impact-low: #d4d4d4;
+  --impact-low-ink: #000;
+  --impact-mid: #737373;
+  --impact-mid-ink: #fff;
+  --impact-high: #171717;
+  --impact-high-ink: #fff;
+}
+
+.dark {
+  --ui-primary: #fff;
+  --ui-bg: #171717;
+  --ui-bg-elevated: #262626;
+  --ui-border: #333;
+  --page: #0a0a0a;
+  --impact-low: #404040;
+  --impact-low-ink: #fff;
+  --impact-mid: #8a8a8a;
+  --impact-mid-ink: #000;
+  --impact-high: #f5f5f5;
+  --impact-high-ink: #000;
+}
+
+body {
+  background: var(--page);
+}
+
+h1, h2, h3 {
+  font-family: var(--font-display);
+  letter-spacing: -0.015em;
+}
+
+@utility panel {
+  background: var(--ui-bg);
+  border-radius: 1.25rem;
+}

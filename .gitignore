@@ -1,0 +1,24 @@
+# Dependências
+node_modules/
+
+# Build do Nuxt/Nitro
+.nuxt/
+.output/
+.nitro/
+.cache/
+dist/
+
+# Banco local
+.data/
+
+# Logs e ambiente
+logs/
+*.log
+.env
+.env.*
+!.env.example
+
+# Outros
+coverage/
+*.tsbuildinfo
+.DS_Store
